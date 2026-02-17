@@ -1,0 +1,17 @@
+C:\ROGELIO\calculadora1\bin\Debug\net7.0-windows\calculadora1.exe
+C:\ROGELIO\calculadora1\bin\Debug\net7.0-windows\calculadora1.deps.json
+C:\ROGELIO\calculadora1\bin\Debug\net7.0-windows\calculadora1.runtimeconfig.json
+C:\ROGELIO\calculadora1\bin\Debug\net7.0-windows\calculadora1.dll
+C:\ROGELIO\calculadora1\bin\Debug\net7.0-windows\calculadora1.pdb
+C:\ROGELIO\calculadora1\obj\Debug\net7.0-windows\calculadora1.csproj.AssemblyReference.cache
+C:\ROGELIO\calculadora1\obj\Debug\net7.0-windows\calculadora1.Form1.resources
+C:\ROGELIO\calculadora1\obj\Debug\net7.0-windows\calculadora1.csproj.GenerateResource.cache
+C:\ROGELIO\calculadora1\obj\Debug\net7.0-windows\calculadora1.GeneratedMSBuildEditorConfig.editorconfig
+C:\ROGELIO\calculadora1\obj\Debug\net7.0-windows\calculadora1.AssemblyInfoInputs.cache
+C:\ROGELIO\calculadora1\obj\Debug\net7.0-windows\calculadora1.AssemblyInfo.cs
+C:\ROGELIO\calculadora1\obj\Debug\net7.0-windows\calculadora1.csproj.CoreCompileInputs.cache
+C:\ROGELIO\calculadora1\obj\Debug\net7.0-windows\calculadora1.dll
+C:\ROGELIO\calculadora1\obj\Debug\net7.0-windows\refint\calculadora1.dll
+C:\ROGELIO\calculadora1\obj\Debug\net7.0-windows\calculadora1.pdb
+C:\ROGELIO\calculadora1\obj\Debug\net7.0-windows\calculadora1.genruntimeconfig.cache
+C:\ROGELIO\calculadora1\obj\Debug\net7.0-windows\ref\calculadora1.dll
